@@ -18,19 +18,19 @@ artist_pages:
   .discography { font-size: .875rem; line-height: 1.4; }
   .discography th, .discography td { padding: .5em .6em; text-align: left; vertical-align: top; border-bottom: 1px solid #ddd; }
   .discography th { font-family: 'PT Sans Narrow', sans-serif; text-transform: uppercase; border-bottom: 2px solid #333332; white-space: nowrap; }
-  .discography td.date { min-width: 6.5em; color: #666; }
+  .discography td.date { white-space: nowrap; color: #666; }
   .discography .note { display: block; color: #666; font-size: .8125rem; }
   .discography a { border-bottom: 1px dotted #fbb; }
 </style>
 
 <h2>Discography</h2>
 
-<p>Joe Sepi plays on {{ discography | size }} releases from 1994 to 2026: solo records, nine bands and a pile of compilations, from Boise and Olympia to Chicago, the Hudson Valley and New Haven. Oldest first. "c." means only the year or month is known, and Bandcamp dates for older records are often the digital upload date.</p>
+<p>Joe Sepi plays on {{ discography | size }} releases from 1994 to 2026: solo records, nine bands and a pile of compilations, from Boise and Olympia to Chicago, the Hudson Valley and New Haven. Oldest first.</p>
 
 <div class="discography-wrap">
 <table class="discography">
   <thead>
-    <tr><th>Date</th><th>Title</th><th>Artist</th><th>Format</th><th>Label</th><th>Joe's role</th></tr>
+    <tr><th>Year</th><th>Title</th><th>Artist</th><th>Format</th><th>Label</th><th>Joe's role</th></tr>
   </thead>
   <tbody>
   {%- for r in discography %}
