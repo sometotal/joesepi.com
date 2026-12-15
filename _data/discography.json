@@ -14,6 +14,7 @@
   {"date": "2004", "title": "In The Can", "artist": "GasMasK", "format": "Album, CD", "label": "PVX", "role": "Member"},
   {"date": "2004", "title": "The Relay Project Audiomagazine", "url": "https://www.discogs.com/release/10028324-Various-The-Relay-Project-Audiomagazine", "note": "track 7, \"Illinois 8 Am\"", "artist": "Joe Sepi", "format": "Compilation, CD/CD-ROM", "label": "Not on label", "role": "Artist"},
   {"date": "2005", "title": "Louderness", "url": "https://thebearhawk.bandcamp.com/album/louderness", "artist": "Bearhawk", "format": "Album, CD", "label": "PVX", "role": "Lead guitar"},
+  {"date": "2005", "title": "WorKBooK", "artist": "GasMasK", "format": "Album, CD", "label": "PVX", "role": "Member"},
   {"date": "2006", "title": "Skull Skill", "url": "https://centuryrocketbuilding.bandcamp.com/album/skull-skill", "artist": "Century Rocket Building", "format": "Album, CD", "label": "PVX (self-released)", "role": "Writer, performer (guitar)"},
   {"date": "2006", "title": "An Idiot To Not Appreciate Your Time: The Songs Of Silkworm", "url": "https://www.discogs.com/release/804368-Various-An-Idiot-To-Not-Appreciate-Your-Time-The-Songs-Of-Silkworm", "note": "disc 2, track 13, \"A Cockfight Of Feelings\"", "artist": "Joe Sepi", "format": "Tribute compilation, 2xCD", "label": "Genuflect Records", "role": "Artist"},
   {"date": "2006", "title": "Copper Press Presents... cp27", "url": "https://www.discogs.com/release/15138501-Various-Copper-Press-Presents-cp27", "note": "disc 2, track 7, \"Much Worse And Better\"", "artist": "Century Rocket Building", "format": "Compilation, 2xCD (with magazine issue 27)", "label": "Copper Press (CP027)", "role": "Guitar"},
@@ -38,6 +39,5 @@
   {"date": "2024", "title": "April 2024: Sparklehorse", "url": "https://prfmonthlytributeseries.bandcamp.com/album/april-2024-sparklehorse", "note": "track 27, \"Everytime I'm with You\"", "artist": "Joe Sepi + Ben Myers", "format": "Tribute compilation, digital", "label": "PRF", "role": "Artist"},
   {"date": "2024", "title": "PRFBBQ 2024 - Chicago", "url": "https://prfbbq.bandcamp.com/album/prfbbq-2024-chicago-2", "note": "track 10, \"July\"", "artist": "Discount Fireworks", "format": "Compilation, digital", "label": "PRFBBQ", "role": "Guitar, vocals"},
   {"date": "2025", "title": "Burning Sound (single)", "url": "https://sometotal.com/releases/str-004/", "artist": "Discount Fireworks", "format": "Single", "label": "Some Total (STR-004)", "role": "Guitar, lead vocals, engineer"},
-  {"date": "2026", "title": "Burning Sound", "url": "https://sometotal.com/releases/str-005/", "artist": "Discount Fireworks", "format": "EP, 10\" red vinyl (100 copies)", "label": "Some Total (STR-005)", "role": "Guitar, vocals, recording"},
-  {"date": "", "title": "WorKBooK", "artist": "GasMasK", "format": "Album, CD", "label": "PVX", "role": "Member"}
+  {"date": "2026", "title": "Burning Sound", "url": "https://sometotal.com/releases/str-005/", "artist": "Discount Fireworks", "format": "EP, 10\" red vinyl (100 copies)", "label": "Some Total (STR-005)", "role": "Guitar, vocals, recording"}
 ]
