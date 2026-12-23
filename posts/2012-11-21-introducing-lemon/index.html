@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html class="no-js" lang="en">
 <head>
 <meta charset="utf-8">
@@ -57,7 +57,7 @@
 
 </head>
 
-<body class="article" itemscope itemtype="https://schema.org/WebPage">
+<body class="page" itemscope itemtype="https://schema.org/WebPage">
 
 <!--[if lt IE 9]><div class="browser-upgrade alert alert-info">You are using an <strong>outdated</strong> browser. Please <a href="http://browsehappy.com/">upgrade your browser</a> to improve your experience.</div><![endif]-->
 
@@ -92,7 +92,7 @@
 
 
 
-<div id="main" role="main" itemprop="mainContentOfPage" itemscope itemtype="https://schema.org/Blog">
+<div id="main" role="main"  itemprop="mainContentOfPage">
   <div class="article-author-side">
     <img src="/assets/img/IMG_8368_crop3.jpg" class="bio-photo" alt="Joe Sepi bio photo"></a>
 <h3>Joe Sepi</h3>
@@ -107,17 +107,40 @@
 <a href="https://joesepi.tumblr.com" class="author-social" target="_blank"><i class="icon-tumblr"></i> Tumblr</a>
 
   </div>
-  <article itemscope itemtype="https://schema.org/BlogPosting" itemprop="blogPost">
-    <div class="headline-wrap">
-      <h1 itemprop="name"></h1>
-      <h2></h2>
-    </div><!--/ .headline-wrap -->
+  <article itemscope itemtype="https://schema.org/CreativeWork">
+    <h1 itemprop="name"></h1>
     <div class="article-wrap" itemprop="text">
-      <p style="background-color:#FFFBCC; padding:5px;">
+      <style>
+  .blog-title { margin-bottom: .25em; }
+  .blog-meta, .blog-note, .blog-list .date { color: #666; font-size: .875rem; }
+  .blog-list { list-style: none; margin-left: 0; padding-left: 0; }
+  .blog-list li { display: flex; gap: 1em; margin-bottom: .35em; }
+  .blog-list .date { flex: 0 0 3.75em; line-height: inherit; }
+  .blog-body::after { content: ""; display: block; clear: both; }
+  .blog-body img { max-width: 100%; height: auto; }
+  .blog-body .alignright { float: right; margin: 0 0 15px 15px; }
+  .lost-photo { display: block; margin: 0 0 1em; padding: .4em .8em; border-left: 3px solid #ddd; color: #666; font-size: .875rem; font-style: italic; }
+  .stand-in-photo { float: left; width: 300px; max-width: 100%; margin: 0 15px 15px 0; }
+  .stand-in-photo img { display: block; width: 100%; }
+  .stand-in-photo span { display: block; margin-top: .4em; color: #666; font-size: .8125rem; line-height: 1.4; }
+  .blog-comment { margin: 0 0 1.25em; }
+  .blog-comment p { margin: 0 0 .4em; }
+  .blog-pager { display: flex; justify-content: space-between; gap: 2em; margin: 2em 0; }
+  .blog-pager :last-child { text-align: right; }
+  @media (max-width: 480px) { .blog-body img[align], .blog-body .alignright, .stand-in-photo { float: none; margin: 0 0 1em !important; } }
+</style>
+
+
+<p class="blog-meta"><a href="/blog/">Blog archive, 2005&ndash;2012</a></p>
+<h1 class="blog-title">Introducing Lemon</h1>
+<p class="blog-meta"><time datetime="2012-11-21">November 21, 2012</time> &middot; OtherPeoplesMusic</p>
+
+<div class="blog-body">
+<p style="background-color:#FFFBCC; padding:5px;">
   Here is a little note I sent to a couple of friends. Upon reflection, I thought it could make for a nice little album review and endorsement. So I am sharing it with you too.
 </p>
 <p>Hey Guys,</p>
-<p><a href="http://www.joesepi.com/wp-content/uploads/2012/11/51FKHHRSM1L._SL500_AA300_.jpeg"><img src="http://www.joesepi.com/wp-content/uploads/2012/11/51FKHHRSM1L._SL500_AA300_-150x150.jpeg" alt="" title="Cheer Accident - Introducing Lemon" width="150" height="150" class="alignright size-thumbnail wp-image-135" /></a>I was listening to a band this morning and thought of you. The band is called Cheer Accident. They are stalwarts on the Chicago scene and are old friends of mine. I suspect you would enjoy hearing them.</p>
+<p><a href="/wp-content/uploads/2012/11/51FKHHRSM1L._SL500_AA300_.jpeg"><img src="/wp-content/uploads/2012/11/51FKHHRSM1L._SL500_AA300_-150x150.jpeg" alt="" title="Cheer Accident - Introducing Lemon" width="150" height="150" class="alignright size-thumbnail wp-image-135" /></a>I was listening to a band this morning and thought of you. The band is called Cheer Accident. They are stalwarts on the Chicago scene and are old friends of mine. I suspect you would enjoy hearing them.</p>
 <p>I was listening to their album <em>Introducing Lemon</em> this morning. The first track is 22 minutes long and instrumental. Most of their songs are instrumental. It takes about 12 minutes to really get to what makes Cheer Accident great, but when you get there, it is really awesome. The first 12 minutes are good too, but their true goodness comes about half way into this long song. What starts out as interesting, complex and intriguing goes dark and even more interesting, complex and intriguing.</p>
 <p>I hope you guys look up this album on [<em>insert favorite online music service here</em>] and check out that first song. Let it play into the second song and you get even more of a glimpse into the amazing depth of Cheer Accident.</p>
 <p>I once turned on the tv and saw them playing on a public access station in front of a green screen; they were all wearing the same color clothes as the green screen as well. Strange imagery gave great visuals to their odd music. It was fantastic.</p>
@@ -126,26 +149,24 @@
 <li>Joe</li>
 </ul>
 
-      <hr />
-      <footer role="contentinfo">
-        <div class="article-author-bottom">
-          <img src="/assets/img/IMG_8368_crop3.jpg" class="bio-photo" alt="Joe Sepi bio photo"></a>
-<h3>Joe Sepi</h3>
-<p>Code, Music, Life</p>
-<a href="https://twitter.com/joe_sepi" class="author-social" target="_blank"><i class="icon-twitter"></i> Twitter</a>
-<a href="https://github.com/joesepi" class="author-social" target="_blank"><i class="icon-github"></i> Github</a>
-<a href="https://facebook.com/joesepi" class="author-social" target="_blank"><i class="icon-facebook"></i> Facebook</a>
-<a href="https://instagram.com/joesepi" class="author-social" target="_blank"><i class="icon-instagram"></i> Instagram</a>
+</div>
 
-<a href="https://linkedin.com/in/joesepi" class="author-social" target="_blank"><i class="icon-linkedin"></i> LinkedIn</a>
 
-<a href="https://joesepi.tumblr.com" class="author-social" target="_blank"><i class="icon-tumblr"></i> Tumblr</a>
 
-        </div>
-      </footer>
+
+
+
+
+<nav class="blog-pager" aria-label="Blog archive">
+  <span>&larr; <a href="/2011/09/15/persisting-changes/">Persisting Changes</a></span>
+  <span></span>
+</nav>
+
+<p class="blog-note">This is an old post, kept as it was. Most links go to the Internet Archive's copy from around that date.</p>
+
     </div><!-- /.article-wrap -->
   </article>
-</div><!-- /#main -->
+</div><!-- /#index -->
 
 <div class="footer-wrap">
   <footer>

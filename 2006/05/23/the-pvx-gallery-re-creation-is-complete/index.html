@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html class="no-js" lang="en">
 <head>
 <meta charset="utf-8">
@@ -57,7 +57,7 @@
 
 </head>
 
-<body class="article" itemscope itemtype="https://schema.org/WebPage">
+<body class="page" itemscope itemtype="https://schema.org/WebPage">
 
 <!--[if lt IE 9]><div class="browser-upgrade alert alert-info">You are using an <strong>outdated</strong> browser. Please <a href="http://browsehappy.com/">upgrade your browser</a> to improve your experience.</div><![endif]-->
 
@@ -92,7 +92,7 @@
 
 
 
-<div id="main" role="main" itemprop="mainContentOfPage" itemscope itemtype="https://schema.org/Blog">
+<div id="main" role="main"  itemprop="mainContentOfPage">
   <div class="article-author-side">
     <img src="/assets/img/IMG_8368_crop3.jpg" class="bio-photo" alt="Joe Sepi bio photo"></a>
 <h3>Joe Sepi</h3>
@@ -107,36 +107,57 @@
 <a href="https://joesepi.tumblr.com" class="author-social" target="_blank"><i class="icon-tumblr"></i> Tumblr</a>
 
   </div>
-  <article itemscope itemtype="https://schema.org/BlogPosting" itemprop="blogPost">
-    <div class="headline-wrap">
-      <h1 itemprop="name"></h1>
-      <h2></h2>
-    </div><!--/ .headline-wrap -->
+  <article itemscope itemtype="https://schema.org/CreativeWork">
+    <h1 itemprop="name"></h1>
     <div class="article-wrap" itemprop="text">
-      <p><img border="1" align="right" style="margin: 0px 0px 15px 15px" alt="Century Rocket Building at Reelsounds" title="Century Rocket Building at Reelsounds" src="http://pensamplivox.com/gallery/d/2059-2/aaa_001.jpg" />I have finished adding what we had in the previous pvx photo gallery. It was a huge pain in the ass, but it was worth it. There were tons of photos in there (and are again) and it bothered me so much to not have them up anymore.</p>
-<p>Besides the usual bounty of <a target="_blank" title="Century Rocket Building" href="http://www.pensamplivox.com/crb">Century Rocket Building</a>, <a target="_blank" title="Bearhawk" href="http://www.pensamplivox.com/bearhawk">Bearhawk</a>, <a target="_blank" title="Gasmask" href="http://www.pensamplivox.com/gasmask">Gasmask</a> and <a target="_blank" title="Me, myself and I" href="http://www.pensamplivox.com/sepi">your’s truly</a>, you’ll find choice pix of Mouse and Fig from <a target="_blank" title="Reelsounds Studio - in Scenic Skokie IL" href="http://www.reelsoundschicago.com">Reelsounds</a>, <a target="_blank" title="A site dedicated to the loss of our three friends" href="http://www.dougjohnmichael.com">Michael Dahlquist</a> (<a target="_blank" title="I love Silkworm!" href="http://www.silkworm.net">SKWM</a>), <a target="_blank" title="Dean builds things" href="http://www.bernardinifb.com">Dean Bernadini</a> (<a target="_blank" title="Dean married into Chevelle" href="http://www.sonybmgmedia.com/media/1/4353/h11461731353844353.jpg">Chevelle</a>), <a target="_blank" title="Jason co-founded Found Magazine" href="http://www.foundmagazine.com">Bitner</a>, <a target="_blank" title="Oh... Thax" href="http://www.thaxdouglas.com/">Thax</a>, <a target="_blank" title="Grant is Grant" href="http://www.granthart.com">Grant Hart</a>, <a target="_blank" title="Just some good ol boys" href="http://www.freemarvin.com">Cornfed</a>, The Grievers, the many Oucho Bands, The BombBoys (<a title="The Bookoos" target="_blank" href="http://www.sonicbids.com/BooKoos">the bookoos</a>) and many many more.</p>
-<p>See the <a target="_blank" title="So much recording..." href="http://pensamplivox.com/gallery/v/studio_crb/">entire recording process of Skull Skill</a>, the soon to be released CRB album. Or the <a target="_blank" title="Dropping a bear in the lake" href="http://pensamplivox.com/gallery/v/reelsounds_d-01/">many tireless hours recording Louderness</a>, the recently released Bearhawk album. There are also the sepi sessions which include <a target="_blank" title="Crunch time" href="http://pensamplivox.com/gallery/v/sepisessions/">7 songs and 5 drummers</a>. Other highlights include <a target="_blank" title="The anti-parade" href="http://pensamplivox.com/gallery/v/gasmask_stpats/">StPatsParade</a>, <a target="_blank" title="Rock in the afternoon" href="http://pensamplivox.com/gallery/v/CalsFest2003/">CalsFest</a>, the Marklund shows for <a target="_blank" title="Stripped and nice" href="http://pensamplivox.com/gallery/v/marklund_d/">D’Illustrio</a> (bearhawk) and the <a target="_blank" title="Thank you Jon!" href="http://pensamplivox.com/gallery/v/marklund_01/">Acoustic CRB duo</a>, the <a target="_blank" title="Photos by Eric Fogleman" href="http://pensamplivox.com/gallery/v/crb_bottomlounge/">professional shots of CRB</a> and the <a target="_blank" title="Fall through a hammick" href="http://pensamplivox.com/gallery/v/croninBBQ/">Cronin BBQ show</a>.</p>
+      <style>
+  .blog-title { margin-bottom: .25em; }
+  .blog-meta, .blog-note, .blog-list .date { color: #666; font-size: .875rem; }
+  .blog-list { list-style: none; margin-left: 0; padding-left: 0; }
+  .blog-list li { display: flex; gap: 1em; margin-bottom: .35em; }
+  .blog-list .date { flex: 0 0 3.75em; line-height: inherit; }
+  .blog-body::after { content: ""; display: block; clear: both; }
+  .blog-body img { max-width: 100%; height: auto; }
+  .blog-body .alignright { float: right; margin: 0 0 15px 15px; }
+  .lost-photo { display: block; margin: 0 0 1em; padding: .4em .8em; border-left: 3px solid #ddd; color: #666; font-size: .875rem; font-style: italic; }
+  .stand-in-photo { float: left; width: 300px; max-width: 100%; margin: 0 15px 15px 0; }
+  .stand-in-photo img { display: block; width: 100%; }
+  .stand-in-photo span { display: block; margin-top: .4em; color: #666; font-size: .8125rem; line-height: 1.4; }
+  .blog-comment { margin: 0 0 1.25em; }
+  .blog-comment p { margin: 0 0 .4em; }
+  .blog-pager { display: flex; justify-content: space-between; gap: 2em; margin: 2em 0; }
+  .blog-pager :last-child { text-align: right; }
+  @media (max-width: 480px) { .blog-body img[align], .blog-body .alignright, .stand-in-photo { float: none; margin: 0 0 1em !important; } }
+</style>
 
-      <hr />
-      <footer role="contentinfo">
-        <div class="article-author-bottom">
-          <img src="/assets/img/IMG_8368_crop3.jpg" class="bio-photo" alt="Joe Sepi bio photo"></a>
-<h3>Joe Sepi</h3>
-<p>Code, Music, Life</p>
-<a href="https://twitter.com/joe_sepi" class="author-social" target="_blank"><i class="icon-twitter"></i> Twitter</a>
-<a href="https://github.com/joesepi" class="author-social" target="_blank"><i class="icon-github"></i> Github</a>
-<a href="https://facebook.com/joesepi" class="author-social" target="_blank"><i class="icon-facebook"></i> Facebook</a>
-<a href="https://instagram.com/joesepi" class="author-social" target="_blank"><i class="icon-instagram"></i> Instagram</a>
 
-<a href="https://linkedin.com/in/joesepi" class="author-social" target="_blank"><i class="icon-linkedin"></i> LinkedIn</a>
+<p class="blog-meta"><a href="/blog/">Blog archive, 2005&ndash;2012</a></p>
+<h1 class="blog-title">The pvx gallery re-creation is complete!</h1>
+<p class="blog-meta"><time datetime="2006-05-23">May 23, 2006</time> &middot; MyBandRules!</p>
 
-<a href="https://joesepi.tumblr.com" class="author-social" target="_blank"><i class="icon-tumblr"></i> Tumblr</a>
+<div class="blog-body">
+<p><span class="lost-photo">Photo not saved: Century Rocket Building at Reelsounds</span>I have finished adding what we had in the previous pvx photo gallery. It was a huge pain in the ass, but it was worth it. There were tons of photos in there (and are again) and it bothered me so much to not have them up anymore.</p>
+<p>Besides the usual bounty of <a target="_blank" title="Century Rocket Building" href="https://web.archive.org/web/20060523/http://www.pensamplivox.com/crb">Century Rocket Building</a>, <a target="_blank" title="Bearhawk" href="https://web.archive.org/web/20060523/http://www.pensamplivox.com/bearhawk">Bearhawk</a>, <a target="_blank" title="Gasmask" href="https://web.archive.org/web/20060523/http://www.pensamplivox.com/gasmask">Gasmask</a> and <a target="_blank" title="Me, myself and I" href="https://web.archive.org/web/20060523/http://www.pensamplivox.com/sepi">your’s truly</a>, you’ll find choice pix of Mouse and Fig from <a target="_blank" title="Reelsounds Studio - in Scenic Skokie IL" href="https://web.archive.org/web/20060523/http://www.reelsoundschicago.com">Reelsounds</a>, <a target="_blank" title="A site dedicated to the loss of our three friends" href="http://www.dougjohnmichael.com">Michael Dahlquist</a> (<a target="_blank" title="I love Silkworm!" href="https://web.archive.org/web/20060523/http://www.silkworm.net">SKWM</a>), <a target="_blank" title="Dean builds things" href="https://web.archive.org/web/20060523/http://www.bernardinifb.com">Dean Bernadini</a> (<a target="_blank" title="Dean married into Chevelle" href="https://web.archive.org/web/20060523/http://www.sonybmgmedia.com/media/1/4353/h11461731353844353.jpg">Chevelle</a>), <a target="_blank" title="Jason co-founded Found Magazine" href="https://web.archive.org/web/20060523/http://www.foundmagazine.com">Bitner</a>, <a target="_blank" title="Oh... Thax" href="https://web.archive.org/web/20060523/http://www.thaxdouglas.com/">Thax</a>, <a target="_blank" title="Grant is Grant" href="https://web.archive.org/web/20060523/http://www.granthart.com">Grant Hart</a>, <a target="_blank" title="Just some good ol boys" href="https://web.archive.org/web/20060523/http://www.freemarvin.com">Cornfed</a>, The Grievers, the many Oucho Bands, The BombBoys (<a title="The Bookoos" target="_blank" href="https://web.archive.org/web/20060523/http://www.sonicbids.com/BooKoos">the bookoos</a>) and many many more.</p>
+<p>See the <a target="_blank" title="So much recording..." href="https://web.archive.org/web/20060523/http://pensamplivox.com/gallery/v/studio_crb/">entire recording process of Skull Skill</a>, the soon to be released CRB album. Or the <a target="_blank" title="Dropping a bear in the lake" href="https://web.archive.org/web/20060523/http://pensamplivox.com/gallery/v/reelsounds_d-01/">many tireless hours recording Louderness</a>, the recently released Bearhawk album. There are also the sepi sessions which include <a target="_blank" title="Crunch time" href="https://web.archive.org/web/20060523/http://pensamplivox.com/gallery/v/sepisessions/">7 songs and 5 drummers</a>. Other highlights include <a target="_blank" title="The anti-parade" href="https://web.archive.org/web/20060523/http://pensamplivox.com/gallery/v/gasmask_stpats/">StPatsParade</a>, <a target="_blank" title="Rock in the afternoon" href="https://web.archive.org/web/20060523/http://pensamplivox.com/gallery/v/CalsFest2003/">CalsFest</a>, the Marklund shows for <a target="_blank" title="Stripped and nice" href="https://web.archive.org/web/20060523/http://pensamplivox.com/gallery/v/marklund_d/">D’Illustrio</a> (bearhawk) and the <a target="_blank" title="Thank you Jon!" href="https://web.archive.org/web/20060523/http://pensamplivox.com/gallery/v/marklund_01/">Acoustic CRB duo</a>, the <a target="_blank" title="Photos by Eric Fogleman" href="https://web.archive.org/web/20060523/http://pensamplivox.com/gallery/v/crb_bottomlounge/">professional shots of CRB</a> and the <a target="_blank" title="Fall through a hammick" href="https://web.archive.org/web/20060523/http://pensamplivox.com/gallery/v/croninBBQ/">Cronin BBQ show</a>.</p>
 
-        </div>
-      </footer>
+</div>
+
+
+
+
+
+
+
+<nav class="blog-pager" aria-label="Blog archive">
+  <span>&larr; <a href="/2006/05/22/cockfight-update/">Cockfight update</a></span>
+  <span><a href="/2006/05/31/recording-recording-recording/">Recording Recording Recording</a> &rarr;</span>
+</nav>
+
+<p class="blog-note">This is an old post, kept as it was. Most links go to the Internet Archive's copy from around that date.</p>
+
     </div><!-- /.article-wrap -->
   </article>
-</div><!-- /#main -->
+</div><!-- /#index -->
 
 <div class="footer-wrap">
   <footer>
