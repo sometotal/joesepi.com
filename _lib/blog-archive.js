@@ -62,7 +62,12 @@ function archiveImage(tag, photos) {
   const original = attribute(tag, 'src')
   const src = original.replace(OWN_HOST, '')
   if (src.startsWith('/wp-content/')) return tag.replace(original, src)
-  if (photos[original]) return tag.replace(original, photos[original])
+  const photo = photos[original]
+  if (photo && photo.standIn) {
+    // A different picture in place of a lost one, with a caption that says so.
+    return `<span class="stand-in-photo"><img src="${photo.standIn}" alt="${photo.alt}"><span>${photo.caption}</span></span>`
+  }
+  if (photo) return tag.replace(original, photo)
 
   const caption = attribute(tag, 'title') || attribute(tag, 'alt')
   return `<span class="lost-photo">Photo not saved${caption ? ': ' + caption : ''}</span>`

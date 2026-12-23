@@ -1,6 +1,11 @@
 {
   "/images/chicagogo_farmteam-tn.jpg": "/assets/img/blog/chicagogo-farmteam-tn.jpg",
   "/images/sears_sings-tn.jpg": "/assets/img/blog/sears-sings-tn.jpg",
+  "http://pensamplivox.com/gallery/d/1380-2/rs_sepisessions018.jpg": {
+    "standIn": "/assets/img/blog/michael-dahlquist-reelsounds.jpg",
+    "alt": "Michael Dahlquist at the drums at Reelsounds",
+    "caption": "Michael Dahlquist at Reelsounds. The original photo here, of Michael, Jim MacGregor and Joe, is lost."
+  },
   "http://pensamplivox.com/oucho/09/oucho-09.jpg": "/assets/img/blog/oucho-09.jpg",
   "http://www.joesepi.com/3friends/3friends.jpg": "/assets/img/blog/3friends.jpg",
   "http://www.joesepi.com/assets/img/posters/07-0825_Dummies.jpg": "/assets/img/blog/07-0825-dummies.jpg",

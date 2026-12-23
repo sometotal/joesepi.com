@@ -8,9 +8,12 @@
   .blog-body img { max-width: 100%; height: auto; }
   .blog-body .alignright { float: right; margin: 0 0 15px 15px; }
   .lost-photo { display: block; margin: 0 0 1em; padding: .4em .8em; border-left: 3px solid #ddd; color: #666; font-size: .875rem; font-style: italic; }
+  .stand-in-photo { float: left; width: 300px; max-width: 100%; margin: 0 15px 15px 0; }
+  .stand-in-photo img { display: block; width: 100%; }
+  .stand-in-photo span { display: block; margin-top: .4em; color: #666; font-size: .8125rem; line-height: 1.4; }
   .blog-comment { margin: 0 0 1.25em; }
   .blog-comment p { margin: 0 0 .4em; }
   .blog-pager { display: flex; justify-content: space-between; gap: 2em; margin: 2em 0; }
   .blog-pager :last-child { text-align: right; }
-  @media (max-width: 480px) { .blog-body img[align], .blog-body .alignright { float: none; margin: 0 0 1em !important; } }
+  @media (max-width: 480px) { .blog-body img[align], .blog-body .alignright, .stand-in-photo { float: none; margin: 0 0 1em !important; } }
 </style>
