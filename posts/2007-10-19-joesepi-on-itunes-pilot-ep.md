@@ -1,7 +1,7 @@
 ---
 title: '*joesepi* on iTunes &#8212; PILOT EP'
 author: joesepi
-layout: post
+layout: blog-post
 permalink: /2007/10/19/joesepi-on-itunes-pilot-ep/
 categories:
   - MyBandRules!

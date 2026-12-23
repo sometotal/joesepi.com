@@ -1,7 +1,7 @@
 ---
 title: 'Les Savy Fav &#8211; Go Forth'
 author: joesepi
-layout: post
+layout: blog-post
 permalink: /2006/09/21/les-savy-fav-on-forth/
 enclosure:
   - |

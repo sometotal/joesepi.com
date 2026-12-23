@@ -1,7 +1,7 @@
 ---
 title: Recording Recording Recording
 author: joesepi
-layout: post
+layout: blog-post
 permalink: /2006/05/31/recording-recording-recording/
 categories:
   - MyBandRules!

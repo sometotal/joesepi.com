@@ -1,7 +1,7 @@
 ---
 title: 'Devil&#8217;s Show video on YouTube'
 author: joesepi
-layout: post
+layout: blog-post
 permalink: /2007/01/24/devils-show-video-on-youtube/
 categories:
   - MyBandRules!

@@ -1,0 +1,33 @@
+---
+layout: page
+---
+{% include '_blog-style.html' %}
+
+<p class="blog-meta"><a href="/blog/">Blog archive, 2005&ndash;2012</a></p>
+<h1 class="blog-title">{{ title }}</h1>
+<p class="blog-meta"><time datetime="{{ page.date | utc_date: 'YYYY-MM-DD' }}">{{ page.date | utc_date: 'MMMM D, YYYY' }}</time>{% if categories %} &middot; {{ categories | join: ', ' }}{% endif %}</p>
+
+<div class="blog-body">
+{{ content | archive_html: page.date, blogPhotos }}
+</div>
+
+{% assign key = page.date | utc_date: 'YYYY-MM-DD' | append: '-' | append: page.fileSlug %}
+{% assign comments = blogComments[key] %}
+{% if comments %}
+<h2>Comments</h2>
+{% for comment in comments %}
+<div class="blog-comment">
+  <p class="blog-meta"><strong>{{ comment.author | escape }}</strong>, {{ comment.date | utc_date: 'MMMM D, YYYY' }}</p>
+  <p>{{ comment.text | escape | newline_to_br }}</p>
+</div>
+{% endfor %}
+{% endif %}
+
+{% assign older = collections.blogArchive | getPreviousCollectionItem: page %}
+{% assign newer = collections.blogArchive | getNextCollectionItem: page %}
+<nav class="blog-pager" aria-label="Blog archive">
+  <span>{% if older %}&larr; <a href="{{ older.url }}">{{ older.data.title }}</a>{% endif %}</span>
+  <span>{% if newer %}<a href="{{ newer.url }}">{{ newer.data.title }}</a> &rarr;{% endif %}</span>
+</nav>
+
+<p class="blog-note">This is an old post, kept as it was. Most links go to the Internet Archive's copy from around that date.</p>

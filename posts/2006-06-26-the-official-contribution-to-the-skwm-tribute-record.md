@@ -1,7 +1,7 @@
 ---
 title: The official contribution to the SKWM tribute record
 author: joesepi
-layout: post
+layout: blog-post
 permalink: /2006/06/26/the-official-contribution-to-the-skwm-tribute-record/
 categories:
   - MyBandRules!

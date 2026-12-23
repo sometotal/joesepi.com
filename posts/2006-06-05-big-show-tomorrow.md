@@ -1,7 +1,7 @@
 ---
 title: Big show tomorrow
 author: joesepi
-layout: post
+layout: blog-post
 permalink: /2006/06/05/big-show-tomorrow/
 categories:
   - MyBandRules!

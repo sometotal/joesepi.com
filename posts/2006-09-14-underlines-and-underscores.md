@@ -1,7 +1,7 @@
 ---
 title: Underlines and Underscores
 author: joesepi
-layout: post
+layout: blog-post
 permalink: /2006/09/14/underlines-and-underscores/
 categories:
   - ThePoetTree

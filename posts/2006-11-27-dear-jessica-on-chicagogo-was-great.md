@@ -1,7 +1,7 @@
 ---
 title: Dear Jessica on Chicagogo was great
 author: joesepi
-layout: post
+layout: blog-post
 permalink: /2006/11/27/dear-jessica-on-chicagogo-was-great/
 categories:
   - MyBandRules!

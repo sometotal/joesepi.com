@@ -1,7 +1,7 @@
 ---
 title: 'Remembering&#8230;'
 author: joesepi
-layout: post
+layout: blog-post
 permalink: /2006/07/14/remembering/
 categories:
   - Blah!Blah!Blah!

@@ -1,7 +1,7 @@
 ---
 title: '9th Annual !OUCHO! fest &#8211; RockOut CookOut'
 author: joesepi
-layout: post
+layout: blog-post
 permalink: /2007/09/06/9th-annual-oucho-fest-rockout-cookout/
 categories:
   - MyBandRules!

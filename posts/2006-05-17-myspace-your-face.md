@@ -1,7 +1,7 @@
 ---
 title: MySpace, your face
 author: joesepi
-layout: post
+layout: blog-post
 permalink: /2006/05/17/myspace-your-face/
 categories:
   - MyBandRules!

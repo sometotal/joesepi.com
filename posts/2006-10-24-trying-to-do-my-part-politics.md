@@ -1,7 +1,7 @@
 ---
 title: 'Trying to do my part &#8211; politics'
 author: joesepi
-layout: post
+layout: blog-post
 permalink: /2006/10/24/trying-to-do-my-part-politics/
 categories:
   - Blah!Blah!Blah!

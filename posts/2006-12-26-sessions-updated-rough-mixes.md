@@ -1,7 +1,7 @@
 ---
 title: Sessions updated (rough mixes)
 author: joesepi
-layout: post
+layout: blog-post
 permalink: /2006/12/26/sessions-updated-rough-mixes/
 categories:
   - MyBandRules!

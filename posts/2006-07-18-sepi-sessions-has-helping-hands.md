@@ -1,7 +1,7 @@
 ---
 title: Sepi Sessions has helping hands
 author: joesepi
-layout: post
+layout: blog-post
 permalink: /2006/07/18/sepi-sessions-has-helping-hands/
 categories:
   - MyBandRules!

@@ -1,7 +1,7 @@
 ---
 title: Persisting Changes
 author: joesepi
-layout: post
+layout: blog-post
 permalink: /2011/09/15/persisting-changes/
 categories:
   - Web Dev

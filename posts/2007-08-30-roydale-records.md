@@ -1,7 +1,7 @@
 ---
 title: Roydale Records
 author: joesepi
-layout: post
+layout: blog-post
 permalink: /2007/08/30/roydale-records/
 categories:
   - MyBandRules!

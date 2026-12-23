@@ -1,7 +1,7 @@
 ---
 title: Faster in quirks mode?
 author: joesepi
-layout: post
+layout: blog-post
 permalink: /2011/03/18/faster-in-quirks-mode/
 categories:
   - Web Develoment

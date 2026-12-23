@@ -1,7 +1,7 @@
 ---
 title: Cockfight update
 author: joesepi
-layout: post
+layout: blog-post
 permalink: /2006/05/22/cockfight-update/
 categories:
   - MyBandRules!

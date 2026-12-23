@@ -1,7 +1,7 @@
 ---
 title: '!OUCHO!fest fotos up!'
 author: joesepi
-layout: post
+layout: blog-post
 permalink: /2006/11/28/ouchofest-fotos-up/
 categories:
   - MyBandRules!

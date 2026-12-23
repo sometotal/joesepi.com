@@ -1,7 +1,7 @@
 ---
 title: Second Subterranean
 author: joesepi
-layout: post
+layout: blog-post
 permalink: /2006/05/16/second-subterranean/
 categories:
   - MyBandRules!

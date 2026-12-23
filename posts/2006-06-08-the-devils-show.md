@@ -1,7 +1,7 @@
 ---
 title: 'The Devil&#8217;s Show'
 author: joesepi
-layout: post
+layout: blog-post
 permalink: /2006/06/08/the-devils-show/
 categories:
   - MyBandRules!

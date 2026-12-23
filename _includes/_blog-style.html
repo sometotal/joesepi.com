@@ -1,0 +1,16 @@
+<style>
+  .blog-title { margin-bottom: .25em; }
+  .blog-meta, .blog-note, .blog-list .date { color: #666; font-size: .875rem; }
+  .blog-list { list-style: none; margin-left: 0; padding-left: 0; }
+  .blog-list li { display: flex; gap: 1em; margin-bottom: .35em; }
+  .blog-list .date { flex: 0 0 3.75em; line-height: inherit; }
+  .blog-body::after { content: ""; display: block; clear: both; }
+  .blog-body img { max-width: 100%; height: auto; }
+  .blog-body .alignright { float: right; margin: 0 0 15px 15px; }
+  .lost-photo { display: block; margin: 0 0 1em; padding: .4em .8em; border-left: 3px solid #ddd; color: #666; font-size: .875rem; font-style: italic; }
+  .blog-comment { margin: 0 0 1.25em; }
+  .blog-comment p { margin: 0 0 .4em; }
+  .blog-pager { display: flex; justify-content: space-between; gap: 2em; margin: 2em 0; }
+  .blog-pager :last-child { text-align: right; }
+  @media (max-width: 480px) { .blog-body img[align], .blog-body .alignright { float: none; margin: 0 0 1em !important; } }
+</style>

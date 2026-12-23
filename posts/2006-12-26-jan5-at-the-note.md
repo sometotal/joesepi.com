@@ -1,7 +1,7 @@
 ---
 title: Jan5 at the Note
 author: joesepi
-layout: post
+layout: blog-post
 permalink: /2006/12/26/jan5-at-the-note/
 categories:
   - MyBandRules!

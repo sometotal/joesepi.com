@@ -1,7 +1,7 @@
 ---
 title: '*joesepi* on Chic-a-go-go &#8212; Taping this saturday'
 author: joesepi
-layout: post
+layout: blog-post
 permalink: /2006/11/21/joesepi-on-chic-a-go-go-taping-this-saturday/
 categories:
   - MyBandRules!

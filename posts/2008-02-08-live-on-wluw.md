@@ -1,7 +1,7 @@
 ---
 title: Live on WLUW
 author: joesepi
-layout: post
+layout: blog-post
 permalink: /2008/02/08/live-on-wluw/
 categories:
   - MyBandRules!

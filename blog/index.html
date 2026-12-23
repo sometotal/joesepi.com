@@ -1,0 +1,29 @@
+---
+layout: page
+title: Blog archive, 2005–2012
+permalink: /blog/
+---
+{% include '_blog-style.html' %}
+
+<h1 class="blog-title">joesepi.com, the blog</h1>
+<p class="blog-meta">rock rock rock</p>
+
+<p>Joe Sepi's old WordPress blog: {{ collections.blogArchive | size }} posts from September 2005 to November 2012, mostly about bands, shows and recording in Chicago. It's an archive, so there's nothing to sign up for and no way to comment. There's also <a href="/blog/biography/">the bio from 2007</a>.</p>
+
+{% assign years = collections.blogArchive | group_by_year %}
+{% for group in years reversed %}
+<h2 id="y{{ group.year }}">{{ group.year }}</h2>
+<ul class="blog-list">
+  {%- for post in group.entries reversed %}
+  <li><span class="date">{{ post.date | utc_date: 'MMM D' }}</span> <a href="{{ post.url }}">{{ post.data.title }}</a></li>
+  {%- endfor %}
+</ul>
+{% endfor %}
+
+<h2 id="status-updates">Status updates</h2>
+<p>From 2010 to 2012 the blog also collected one-line updates sent through Ping.fm.</p>
+<ul class="blog-list">
+  {%- for status in blogStatuses reversed %}
+  <li><span class="date" style="flex-basis: 7em">{{ status.date | utc_date: 'MMM D, YYYY' }}</span> <span>{{ status.text | escape }}</span></li>
+  {%- endfor %}
+</ul>

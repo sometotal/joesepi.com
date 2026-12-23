@@ -1,7 +1,7 @@
 ---
 title: Record Release and Roydale Showcase
 author: joesepi
-layout: post
+layout: blog-post
 permalink: /2007/11/07/roydale-showcase/
 categories:
   - MyBandRules!

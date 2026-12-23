@@ -1,7 +1,7 @@
 ---
 title: Videos out there in the ethers of the web
 author: joesepi
-layout: post
+layout: blog-post
 permalink: /2006/06/30/out-there-in-the-ethers-of-the-web/
 categories:
   - MyBandRules!

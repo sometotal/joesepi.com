@@ -1,7 +1,7 @@
 ---
 title: 'Devil&#8217;s show photos'
 author: joesepi
-layout: post
+layout: blog-post
 permalink: /2006/06/13/devils-show-photos/
 categories:
   - MyBandRules!

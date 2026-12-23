@@ -1,7 +1,7 @@
 ---
 title: '&#8230;AYWKUBTTOD on Halloween'
 author: joesepi
-layout: post
+layout: blog-post
 permalink: /2006/11/07/aywkubttod-on-halloween/
 categories:
   - Blah!Blah!Blah!

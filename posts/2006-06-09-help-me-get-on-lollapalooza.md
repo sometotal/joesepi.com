@@ -1,7 +1,7 @@
 ---
 title: Help me get on LOLLAPALOOZA
 author: joesepi
-layout: post
+layout: blog-post
 permalink: /2006/06/09/help-me-get-on-lollapalooza/
 categories:
   - MyBandRules!

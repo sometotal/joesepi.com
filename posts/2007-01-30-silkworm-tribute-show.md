@@ -1,7 +1,7 @@
 ---
 title: Silkworm Tribute Show
 author: joesepi
-layout: post
+layout: blog-post
 permalink: /2007/01/30/silkworm-tribute-show/
 categories:
   - Molto Amore

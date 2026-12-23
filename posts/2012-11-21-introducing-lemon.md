@@ -1,4 +1,5 @@
 ---
+layout: blog-post
 title: Introducing Lemon
 categories:
   - OtherPeoplesMusic

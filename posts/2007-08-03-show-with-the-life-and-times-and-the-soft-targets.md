@@ -1,7 +1,7 @@
 ---
 title: Show with The Life and Times and The Soft Targets
 author: joesepi
-layout: post
+layout: blog-post
 permalink: /2007/08/03/show-with-the-life-and-times-and-the-soft-targets/
 categories:
   - MyBandRules!

@@ -1,7 +1,7 @@
 ---
 title: Mixes of cockfight
 author: joesepi
-layout: post
+layout: blog-post
 permalink: /2006/06/02/mixes-of-cockfight/
 categories:
   - MyBandRules!

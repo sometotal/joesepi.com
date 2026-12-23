@@ -1,7 +1,7 @@
 ---
 title: 'Molto Amore: A Salut! To Silkworm'
 author: joesepi
-layout: post
+layout: blog-post
 permalink: /2007/02/15/molto-amore-a-salut-to-silkworm/
 categories:
   - Molto Amore
