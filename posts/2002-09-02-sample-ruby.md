@@ -2,6 +2,7 @@
 title: Sample Ruby
 author: joesepi
 layout: post
+hide_date: true
 permalink: /2014/09/02/sample-ruby/
 categories:
   - JavaScript

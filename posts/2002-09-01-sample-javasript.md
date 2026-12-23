@@ -2,6 +2,7 @@
 title: Sample JavaScript
 author: joesepi
 layout: post
+hide_date: true
 permalink: /2014/09/01/sample-javascript/
 categories:
   - JavaScript

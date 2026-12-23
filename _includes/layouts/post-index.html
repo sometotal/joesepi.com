@@ -23,7 +23,7 @@
   <div class="post-index" id="index" itemprop="mainContentOfPage" itemscope itemtype="https://schema.org/Blog">
     {{content}}
 
-    <h1 itemprop="name">{{ page.title }}</h1>
+    <h1 itemprop="name">{{ title }}</h1>
 
     <p>There have not been many posts as of late. Maybe more will come soon...</p>
     <p>Looking for the old days? The <a href="/blog/">2005&ndash;2012 blog archive</a> has its own page.</p>
@@ -31,6 +31,7 @@
     {%- for post in collections.posts reversed -%}
       <article itemscope itemtype="https://schema.org/BlogPosting" itemprop="blogPost">
         <h2 itemprop="headline"><a href="{{ post.url }}" rel="bookmark" title="{{ post.data.title }}">{{ post.data.title }}</a></h2>
+        {% unless post.data.hide_date %}<p><time datetime="{{ post.date | utc_date: 'YYYY-MM-DD' }}" itemprop="datePublished">{{ post.date | utc_date: 'MMMM D, YYYY' }}</time></p>{% endunless %}
         <p itemprop="text">{% if post.data.description %}{{ post.data.description }}{% else %}{{ post.data.content | strip_html | strip_newlines | truncate: 120 }}{% endif %}</p>
       </article>
     {% endfor %}
