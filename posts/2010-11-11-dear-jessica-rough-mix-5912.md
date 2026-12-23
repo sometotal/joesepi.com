@@ -1,7 +1,7 @@
 ---
 title: 'Dear Jessica rough mix #5912'
 author: joesepi
-layout: post
+layout: blog-post
 permalink: /2010/11/11/dear-jessica-rough-mix-5912/
 categories:
   - MyBandRules!
@@ -16,6 +16,4 @@ a way that doesn&#8217;t saturate an already crowded mix. Instead of
 having my vocals doubled and tripled all up in front with some  
 panning, I decided to focus on one of mine and pan hard the other  
 two but pull them way back for some color rather than a full  
-frontal vocal attack. 
-
-</param></object>
+frontal vocal attack.

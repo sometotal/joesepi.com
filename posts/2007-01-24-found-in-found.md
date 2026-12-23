@@ -1,7 +1,7 @@
 ---
 title: Found in Found
 author: joesepi
-layout: post
+layout: blog-post
 permalink: /2007/01/24/found-in-found/
 categories:
   - MyBandRules!

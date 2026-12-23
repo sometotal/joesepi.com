@@ -1,7 +1,7 @@
 ---
 title: 'Second City&#8217;s 5th Annual 24hr Improv Benefit'
 author: joesepi
-layout: post
+layout: blog-post
 permalink: /2006/12/06/second-citys-5th-annual-24hr-improv-benefit/
 categories:
   - Blah!Blah!Blah!

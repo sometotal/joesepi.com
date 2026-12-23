@@ -1,7 +1,7 @@
 ---
 title: The pvx gallery re-creation is complete!
 author: joesepi
-layout: post
+layout: blog-post
 permalink: /2006/05/23/the-pvx-gallery-re-creation-is-complete/
 categories:
   - MyBandRules!

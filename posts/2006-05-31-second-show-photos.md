@@ -1,7 +1,7 @@
 ---
 title: Second show photos
 author: joesepi
-layout: post
+layout: blog-post
 permalink: /2006/05/31/second-show-photos/
 categories:
   - MyBandRules!

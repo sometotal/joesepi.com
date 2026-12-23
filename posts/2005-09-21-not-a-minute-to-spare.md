@@ -1,7 +1,7 @@
 ---
 title: Not a minute to spare
 author: joesepi
-layout: post
+layout: blog-post
 permalink: /2005/09/21/not-a-minute-to-spare/
 categories:
   - Blah!Blah!Blah!

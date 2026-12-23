@@ -1,7 +1,7 @@
 ---
 title: Dear Jessica
 author: joesepi
-layout: post
+layout: blog-post
 permalink: /2006/08/18/dear-jessica/
 categories:
   - MyBandRules!

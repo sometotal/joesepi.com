@@ -1,7 +1,7 @@
 ---
 title: Paralegal Parachute
 author: joesepi
-layout: post
+layout: blog-post
 permalink: /2007/05/24/been-awhile/
 categories:
   - Blah!Blah!Blah!

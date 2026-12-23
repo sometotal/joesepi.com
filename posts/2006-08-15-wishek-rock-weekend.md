@@ -1,7 +1,7 @@
 ---
 title: Wishek Rock Weekend
 author: joesepi
-layout: post
+layout: blog-post
 permalink: /2006/08/15/wishek-rock-weekend/
 categories:
   - MyBandRules!

@@ -1,7 +1,7 @@
 ---
 title: Normal nite
 author: joesepi
-layout: post
+layout: blog-post
 permalink: /2011/06/13/normal-nite/
 geo_latitude:
   - 41.290211

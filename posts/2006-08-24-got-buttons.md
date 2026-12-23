@@ -1,7 +1,7 @@
 ---
 title: Got Buttons
 author: joesepi
-layout: post
+layout: blog-post
 permalink: /2006/08/24/got-buttons/
 categories:
   - MyBandRules!

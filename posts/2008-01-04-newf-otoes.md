@@ -1,7 +1,7 @@
 ---
 title: 'Newf O&#8217;toes'
 author: joesepi
-layout: post
+layout: blog-post
 permalink: /2008/01/04/newf-otoes/
 categories:
   - MyBandRules!

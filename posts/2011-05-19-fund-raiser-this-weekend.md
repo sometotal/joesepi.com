@@ -1,7 +1,7 @@
 ---
 title: Fund raiser this weekend
 author: joesepi
-layout: post
+layout: blog-post
 permalink: /2011/05/19/fund-raiser-this-weekend/
 geo_latitude:
   - 40.741073

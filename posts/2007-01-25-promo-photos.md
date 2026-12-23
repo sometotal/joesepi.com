@@ -1,7 +1,7 @@
 ---
 title: Promo Photos
 author: joesepi
-layout: post
+layout: blog-post
 permalink: /2007/01/25/promo-photos/
 categories:
   - MyBandRules!

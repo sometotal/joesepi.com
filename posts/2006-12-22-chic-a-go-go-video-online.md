@@ -1,7 +1,7 @@
 ---
 title: Chic-A-Go-Go Video Online
 author: joesepi
-layout: post
+layout: blog-post
 permalink: /2006/12/22/chic-a-go-go-video-online/
 categories:
   - MyBandRules!

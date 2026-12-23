@@ -1,7 +1,7 @@
 ---
 title: Note Show Photos
 author: joesepi
-layout: post
+layout: blog-post
 permalink: /2007/09/05/note-show-photos/
 categories:
   - MyBandRules!

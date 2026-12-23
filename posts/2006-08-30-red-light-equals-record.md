@@ -1,7 +1,7 @@
 ---
 title: Red light equals record
 author: joesepi
-layout: post
+layout: blog-post
 permalink: /2006/08/30/red-light-equals-record/
 categories:
   - MyBandRules!

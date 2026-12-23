@@ -1,7 +1,7 @@
 ---
 title: '!OUCHO! foto'
 author: joesepi
-layout: post
+layout: blog-post
 permalink: /2007/09/27/oucho-foto/
 categories:
   - MyBandRules!

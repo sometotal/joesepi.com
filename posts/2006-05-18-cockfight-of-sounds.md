@@ -1,7 +1,7 @@
 ---
 title: Cockfight of sounds
 author: joesepi
-layout: post
+layout: blog-post
 permalink: /2006/05/18/cockfight-of-sounds/
 categories:
   - MyBandRules!

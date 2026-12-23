@@ -1,7 +1,7 @@
 ---
 title: Unbelievable GasMasK
 author: joesepi
-layout: post
+layout: blog-post
 permalink: /2006/12/14/unbelievable-gasmask/
 categories:
   - MyBandRules!

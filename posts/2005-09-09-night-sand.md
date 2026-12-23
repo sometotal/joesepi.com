@@ -1,7 +1,7 @@
 ---
 title: Night Sand
 author: joesepi
-layout: post
+layout: blog-post
 permalink: /2005/09/09/night-sand/
 categories:
   - ThePoetTree

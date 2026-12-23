@@ -1,7 +1,7 @@
 ---
 title: Recording Cockfight Photos
 author: joesepi
-layout: post
+layout: blog-post
 permalink: /2006/06/23/recording-cockfight-photos/
 categories:
   - MyBandRules!

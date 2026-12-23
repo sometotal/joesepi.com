@@ -1,7 +1,7 @@
 ---
 title: I miss my friends
 author: joesepi
-layout: post
+layout: blog-post
 permalink: /2005/09/20/i-miss-my-friends/
 categories:
   - Blah!Blah!Blah!

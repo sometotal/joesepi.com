@@ -1,7 +1,7 @@
 ---
 title: 3-Way Back Attack
 author: joesepi
-layout: post
+layout: blog-post
 permalink: /2006/02/02/3-way-back-attack/
 categories:
   - MyBandRules!

@@ -1,7 +1,7 @@
 ---
 title: A foot changes
 author: joesepi
-layout: post
+layout: blog-post
 permalink: /2006/07/13/a-foot-changes/
 categories:
   - MyBandRules!

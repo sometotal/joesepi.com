@@ -1,7 +1,7 @@
 ---
 title: 'Last minute show: This Sat [NOV11] at Corduroy&#8217;s 6-9pm'
 author: joesepi
-layout: post
+layout: blog-post
 permalink: /2006/11/08/last-minute-show-this-sat-nov11-at-corduroys-6-9pm/
 categories:
   - MyBandRules!

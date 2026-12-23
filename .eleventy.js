@@ -1,5 +1,6 @@
 const moment = require("moment")
 const pluralize = require("pluralize")
+const { isArchivePost, archiveHtml, groupByYear } = require("./_lib/blog-archive")
 
 function dateToXmlSchema(value) {
   return new Date(value).toISOString()
@@ -50,6 +51,14 @@ module.exports = function(eleventyConfig) {
   eleventyConfig.addFilter('readtime', readtime);
   eleventyConfig.addFilter('pluralize', pluralize);
   eleventyConfig.addFilter('strip_slash', stripSlash);
+
+  // The 2005-2012 blog archive at /blog/
+  eleventyConfig.addLayoutAlias('blog-post', 'layouts/blog-post.html')
+  eleventyConfig.addCollection('blogArchive', api =>
+    api.getFilteredByTag('posts').filter(isArchivePost))
+  eleventyConfig.addFilter('archive_html', archiveHtml)
+  eleventyConfig.addFilter('group_by_year', groupByYear)
+  eleventyConfig.addFilter('utc_date', (date, format) => moment.utc(date).format(format))
 
   // Copy the directory to the compiled site folder
   eleventyConfig.addPassthroughCopy('assets')

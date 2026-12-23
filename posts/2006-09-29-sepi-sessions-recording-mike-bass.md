@@ -1,7 +1,7 @@
 ---
 title: 'Sepi Sessions &#8211; Recording Mike (bass)'
 author: joesepi
-layout: post
+layout: blog-post
 permalink: /2006/09/29/sepi-sessions-recording-mike-bass/
 categories:
   - MyBandRules!

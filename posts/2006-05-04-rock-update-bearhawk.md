@@ -1,7 +1,7 @@
 ---
 title: 'Rock Update: Bearhawk'
 author: joesepi
-layout: post
+layout: blog-post
 permalink: /2006/05/04/rock-update-bearhawk/
 categories:
   - MyBandRules!

@@ -1,7 +1,7 @@
 ---
 title: My new stereo
 author: joesepi
-layout: post
+layout: blog-post
 permalink: /2006/08/25/my-new-stereo/
 categories:
   - Blah!Blah!Blah!

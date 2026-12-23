@@ -1,7 +1,7 @@
 ---
 title: '!OUCHO!&#8217;s coming&#8230;'
 author: joesepi
-layout: post
+layout: blog-post
 permalink: /2006/10/06/ouchos-coming/
 categories:
   - MyBandRules!

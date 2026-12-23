@@ -1,7 +1,7 @@
 ---
 title: 'Recording progress :: Century Rocket Building'
 author: joesepi
-layout: post
+layout: blog-post
 permalink: /2006/12/13/recording-progress-century-rocket-building/
 categories:
   - MyBandRules!

@@ -1,7 +1,7 @@
 ---
 title: My way is the highway
 author: joesepi
-layout: post
+layout: blog-post
 permalink: /2005/09/22/my-way-is-the-highway/
 categories:
   - Blah!Blah!Blah!

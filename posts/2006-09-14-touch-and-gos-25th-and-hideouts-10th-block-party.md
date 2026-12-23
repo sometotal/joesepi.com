@@ -1,7 +1,7 @@
 ---
 title: 'Touch and Go&#8217;s 25th / Hideout&#8217;s 10th block party'
 author: joesepi
-layout: post
+layout: blog-post
 permalink: /2006/09/14/touch-and-gos-25th-and-hideouts-10th-block-party/
 categories:
   - Blah!Blah!Blah!

@@ -1,7 +1,7 @@
 ---
 title: The Recordings continue
 author: joesepi
-layout: post
+layout: blog-post
 permalink: /2006/12/01/the-recordings-continue/
 categories:
   - MyBandRules!

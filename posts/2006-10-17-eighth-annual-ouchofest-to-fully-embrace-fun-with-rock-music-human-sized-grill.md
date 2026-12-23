@@ -1,7 +1,7 @@
 ---
 title: Eighth Annual !OUCHO!fest To Fully Embrace Fun With Rock Music, Human-Sized Grill
 author: joesepi
-layout: post
+layout: blog-post
 permalink: /2006/10/17/eighth-annual-ouchofest-to-fully-embrace-fun-with-rock-music-human-sized-grill/
 categories:
   - MyBandRules!

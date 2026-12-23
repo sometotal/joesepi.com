@@ -1,7 +1,7 @@
 ---
 title: The pvx Gallery
 author: joesepi
-layout: post
+layout: blog-post
 permalink: /2006/05/19/the-pvx-gallery/
 categories:
   - MyBandRules!
