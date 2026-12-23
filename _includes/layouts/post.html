@@ -22,7 +22,7 @@
   <article itemscope itemtype="https://schema.org/BlogPosting" itemprop="blogPost">
     <div class="headline-wrap">
       <h1 itemprop="name">{{ title }}</h1>
-      {% unless hide_date %}<p><time datetime="{{ page.date | utc_date: 'YYYY-MM-DD' }}" itemprop="datePublished">{{ page.date | utc_date: 'MMMM D, YYYY' }}</time></p>{% endunless %}
+      <p><time datetime="{{ page.date | utc_date: 'YYYY-MM-DD' }}" itemprop="datePublished">{{ page.date | utc_date: 'MMMM D, YYYY' }}</time></p>
     </div><!--/ .headline-wrap -->
     <div class="article-wrap" itemprop="text">
       {{ content }}

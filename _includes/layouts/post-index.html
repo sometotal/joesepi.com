@@ -31,7 +31,7 @@
     {%- for post in collections.posts reversed -%}
       <article itemscope itemtype="https://schema.org/BlogPosting" itemprop="blogPost">
         <h2 itemprop="headline"><a href="{{ post.url }}" rel="bookmark" title="{{ post.data.title }}">{{ post.data.title }}</a></h2>
-        {% unless post.data.hide_date %}<p><time datetime="{{ post.date | utc_date: 'YYYY-MM-DD' }}" itemprop="datePublished">{{ post.date | utc_date: 'MMMM D, YYYY' }}</time></p>{% endunless %}
+        <p><time datetime="{{ post.date | utc_date: 'YYYY-MM-DD' }}" itemprop="datePublished">{{ post.date | utc_date: 'MMMM D, YYYY' }}</time></p>
         <p itemprop="text">{% if post.data.description %}{{ post.data.description }}{% else %}{{ post.data.content | strip_html | strip_newlines | truncate: 120 }}{% endif %}</p>
       </article>
     {% endfor %}
